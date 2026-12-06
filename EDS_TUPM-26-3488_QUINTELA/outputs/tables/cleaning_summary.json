@@ -1,0 +1,53 @@
+{
+  "original_rows": 100000,
+  "original_columns": 21,
+  "original_duplicates": 0,
+  "unique_run_ids": 100000,
+  "outcomes": {
+    "ok": 64822,
+    "CUDA out of memory": 34386,
+    "infra timeout": 792
+  },
+  "missing_values": {
+    "run_id": 0,
+    "benchmark_date": 0,
+    "serving_stack": 0,
+    "gpu": 0,
+    "model": 0,
+    "quantization": 0,
+    "context_length_tokens": 0,
+    "batch_size": 0,
+    "prompt_tokens": 0,
+    "generated_tokens": 0,
+    "ttft_ms": 35178,
+    "tpot_ms": 35178,
+    "tokens_per_sec": 35178,
+    "end_to_end_sec": 35178,
+    "gpu_util_pct": 35178,
+    "power_draw_watt": 35178,
+    "energy_wh": 35178,
+    "cost_usd_per_1m_tokens": 35178,
+    "kv_cache_gb_est": 0,
+    "weight_gb_est": 0,
+    "outcome": 0
+  },
+  "conversion_failures": {
+    "run_id": 0,
+    "context_length_tokens": 0,
+    "batch_size": 0,
+    "generated_tokens": 0,
+    "tpot_ms": 0,
+    "tokens_per_sec": 0,
+    "benchmark_date": 0
+  },
+  "filtered_rows": 1946,
+  "excluded_by_filter": 98054,
+  "duplicates_removed": 0,
+  "missing_removed": 0,
+  "invalid_removed": 0,
+  "final_rows": 1946,
+  "groups": {
+    "Batch 1-8": 1356,
+    "Batch 16+": 590
+  }
+}

@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Unable to complete request</h1><p>{{ message }}</p>{% if current_user.is_authenticated %}<form method="post" action="{{ url_for('run_analysis') }}">{{ action.hidden_tag() }}<button>Run Analysis</button></form>{% endif %}{% endblock %}
